@@ -1,0 +1,179 @@
+{
+  "language": "French",
+  "cefr": "A1",
+  "lesson_number": 1,
+  "title": "Welcome to Paris",
+  "setting": "Charles de Gaulle Airport, Arrival Gate",
+  "protagonist": "Amélie",
+  "conflict": "Amélie just landed in Paris but cannot find her luggage at the carousel.",
+  "lesson_id": "FR_A1_001",
+  "grammar_point": "Definite vs. Indefinite Articles (le/la/les vs. un/une/des)\n\nRules:\n- Use 'le', 'la', 'l'' for specific items (the luggage).\n- Use 'un', 'une' for unspecific items (a suitcase).\n- Must agree with gender and number.\n\nPitfalls:\n- Forgetting that almost everything has a gender.\n- Using 'le' or 'la' before a vowel (always use l').\n\nPro-Tips:\n- Memorize the article WITH the word (e.g., 'la valise', not just 'valise') to internalize gender.",
+  "conjugation_table": "Verb: Chercher (To look for) - Present Tense\n\nJe cherche      | Nous cherchons\nTu cherches     | Vous cherchez\nIl/Elle cherche | Ils/Elles cherchent",
+  "narrative_phases": {
+    "encounter": "Amélie arrive à l'aéroport Charles de Gaulle. Elle est fatiguée après un long vol. Elle marche vers la zone de récupération des bagages. Le panneau indique 'Bagages', mais c'est très grand et chaotique. Elle regarde le carrousel numéro cinq, mais elle ne voit pas sa grande valise rouge.",
+    "complexity": "Elle attend pendant vingt minutes. Beaucoup de gens prennent leurs sacs et partent. Finalement, le carrousel s'arrête. Sa valise n'est pas là. Amélie commence à paniquer. Elle cherche un employé de l'aéroport pour demander de l'aide, mais tout le monde a l'air occupé. Elle voit un petit bureau d'information tricolore.",
+    "resolution": "Amélie s'approche du bureau. Elle explique clairement la situation à l'employé avec son billet à la main. L'employé tape sur son ordinateur et sourit. La valise rouge a été placée sur un autre carrousel par erreur. Amélie marche vers le carrousel numéro sept et trouve enfin sa valise. Elle peut commencer son aventure à Paris."
+  },
+  "dialogue": "Amélie: Excusez-moi, je cherche ma valise rouge. Elle n'est pas sur le carrousel cinq.\nEmployé: Bonjour madame. Avez-vous votre billet et l'étiquette de bagage?\nAmélie: Oui, voici mon billet.\nEmployé: Merci. Un instant s'il vous plaît... Ah, votre valise est au carrousel sept.\nAmélie: Oh, merci beaucoup pour votre aide!\nEmployé: De rien, bon séjour à Paris!",
+  "arabic_sync": {
+    "encounter": "تصل أميلي إلى مطار شارل ديغول. إنها متعبة بعد رحلة طويلة. تمشي نحو منطقة استلام الأمتعة. تشير اللوحة إلى 'الأمتعة'، لكن المكان كبير جدًا وفوضوي. تنظر إلى الحزام الدوار رقم خمسة، لكنها لا ترى حقيبتها الحمراء الكبيرة.",
+    "complexity": "تنتظر لمدة عشرين دقيقة. يأخذ الكثير من الناس حقائبهم ويغادرون. أخيرًا، يتوقف الحزام الدوار. حقيبتها ليست هناك. تبدأ أميلي بالذعر. تبحث عن موظف في المطار لطلب المساعدة، لكن يبدو الجميع مشغولين. ترى مكتب استعلامات صغير بثلاثة ألوان.",
+    "resolution": "تقترب أميلي من المكتب. تشرح الموقف بوضوح للموظف وتذكرتها في يدها. يكتب الموظف على حاسوبه ويبتسم. وُضعت الحقيبة الحمراء على حزام دوار آخر بالخطأ. تمشي أميلي نحو الحزام الدوار رقم سبعة وتجد حقيبتها أخيرًا. يمكنها أن تبدأ مغامرتها في باريس.",
+    "dialogue": "أميلي: معذرة، أبحث عن حقيبتي الحمراء. إنها ليست على الحزام الدوار خمسة.\nالموظف: مرحبًا سيدتي. هل لديك تذكرتك وبطاقة الأمتعة؟\nأميلي: نعم، تفضل تذكرتي.\nالموظف: شكرًا. لحظة من فضلك... آه، حقيبتك عند الحزام الدوار سبعة.\nأميلي: أوه، شكرًا جزيلاً على مساعدتك!\nالموظف: على الرحب والسعة، إقامة سعيدة في باريس!"
+  },
+  "vocabulary": [
+    {
+      "word": "l'aéroport",
+      "ipa": "/l‿a.e.ʁɔ.pɔʁ/",
+      "article": "le (l')",
+      "plural": "les aéroports",
+      "arabic": "المطار",
+      "meaning": "Airport",
+      "examples": [
+        "L'aéroport Charles de Gaulle est très grand. (Formal)",
+        "Je vais à l'aéroport. (Daily)",
+        "Les opérations de l'aéroport sont suspendues. (Professional)",
+        "C'est un substantif masculin. (Linguistic)",
+        "J'suis bloqué à l'aéroport. (Slang)"
+      ]
+    },
+    {
+      "word": "la valise",
+      "ipa": "/la va.liz/",
+      "article": "la",
+      "plural": "les valises",
+      "arabic": "الحقيبة",
+      "meaning": "Suitcase",
+      "examples": [
+        "Veuillez identifier votre valise. (Formal)",
+        "Ma valise est rouge. (Daily)",
+        "Le poids de la valise dépasse la limite. (Professional)",
+        "Un nom féminin standard. (Linguistic)",
+        "J'ai paumé ma valise. (Slang)"
+      ]
+    },
+    {
+      "word": "le billet",
+      "ipa": "/lə bi.jɛ/",
+      "article": "le",
+      "plural": "les billets",
+      "arabic": "التذكرة",
+      "meaning": "Ticket",
+      "examples": [
+        "Présentez votre billet d'embarquement. (Formal)",
+        "Voici mon billet. (Daily)",
+        "Le billet a été réservé via l'agence. (Professional)",
+        "Attention à la double consonne 'll'. (Linguistic)",
+        "J'ai pris un billet pas cher. (Slang)"
+      ]
+    },
+    {
+      "word": "chercher",
+      "ipa": "/ʃɛʁ.ʃe/",
+      "article": "N/A",
+      "plural": "N/A",
+      "arabic": "يبحث",
+      "meaning": "To look for",
+      "examples": [
+        "Je cherche des informations supplémentaires. (Formal)",
+        "Je cherche mes clés. (Daily)",
+        "Nous cherchons de nouveaux investisseurs. (Professional)",
+        "C'est un verbe régulier en -er. (Linguistic)",
+        "Je cherche la galère. (Slang)"
+      ]
+    },
+    {
+      "word": "rouge",
+      "ipa": "/ʁuʒ/",
+      "article": "le (as noun)",
+      "plural": "rouges",
+      "arabic": "أحمر",
+      "meaning": "Red",
+      "examples": [
+        "Le feu était rouge lors de l'incident. (Formal)",
+        "J'aime le rouge. (Daily)",
+        "Le secteur est dans le rouge. (Professional)",
+        "Adjectif épicène (ne change pas au féminin). (Linguistic)",
+        "Il a vu rouge. (Slang)"
+      ]
+    },
+    {
+      "word": "fatigué",
+      "ipa": "/fa.ti.ɡe/",
+      "article": "N/A",
+      "plural": "fatigués",
+      "arabic": "متعب",
+      "meaning": "Tired",
+      "examples": [
+        "Le personnel est fatigué par les heures supplémentaires. (Formal)",
+        "Je suis fatigué ce soir. (Daily)",
+        "L'acier montre des signes de fatigue. (Professional)",
+        "Participe passé utilisé comme adjectif. S'accorde en genre: fatiguée. (Linguistic)",
+        "J'suis crevé, trop fatigué. (Slang)"
+      ]
+    },
+    {
+      "word": "attendre",
+      "ipa": "/a.tɑ̃dʁ/",
+      "article": "N/A",
+      "plural": "N/A",
+      "arabic": "ينتظر",
+      "meaning": "To wait",
+      "examples": [
+        "Veuillez attendre dans la salle dédiée. (Formal)",
+        "J'attends le bus. (Daily)",
+        "Nous attendons le rapport financier. (Professional)",
+        "Verbe du 3ème groupe en -re. (Linguistic)",
+        "J'en ai marre d'attendre. (Slang)"
+      ]
+    },
+    {
+      "word": "le panneau",
+      "ipa": "/lə pa.no/",
+      "article": "le",
+      "plural": "les panneaux",
+      "arabic": "اللوحة / اللافتة",
+      "meaning": "Sign / Board",
+      "examples": [
+        "Observez le panneau de signalisation. (Formal)",
+        "Regarde ce panneau. (Daily)",
+        "Le panneau publicitaire est en construction. (Professional)",
+        "Prend un 'x' au pluriel. (Linguistic)",
+        "Il est tombé dans le panneau. (Slang idiom)"
+      ]
+    },
+    {
+      "word": "l'employé",
+      "ipa": "/l‿ɑ̃.plwa.je/",
+      "article": "le (l')",
+      "plural": "les employés",
+      "arabic": "الموظف",
+      "meaning": "Employee",
+      "examples": [
+        "L'employé a été récompensé ce mois-ci. (Formal)",
+        "L'employé est gentil. (Daily)",
+        "Une réunion avec l'ensemble des employés est prévue. (Professional)",
+        "Ajouter un 'e' pour le féminin: employée. (Linguistic)",
+        "C'est mon boss, je suis qu'un petit employé. (Slang)"
+      ]
+    },
+    {
+      "word": "merci",
+      "ipa": "/mɛʁ.si/",
+      "article": "le (as noun)",
+      "plural": "mercis",
+      "arabic": "شكرا",
+      "meaning": "Thank you",
+      "examples": [
+        "Je vous adresse un grand merci pour votre collaboration. (Formal)",
+        "Merci beaucoup ! (Daily)",
+        "Le client a exprimé ses remerciements. (Professional)",
+        "Souvent utilisé comme interjection invariable. (Linguistic)",
+        "Cimer ! (Slang - verlan)"
+      ]
+    }
+  ],
+  "expressions_100": [
+    "Bonjour", "Bonsoir", "Au revoir", "S'il vous plaît", "Merci beaucoup", "De rien", "Excusez-moi", "Pardon", "Oui", "Non", "Je ne sais pas", "Bien sûr", "D'accord", "Comment allez-vous ?", "Ça va très bien", "Pas mal", "Comme ci, comme ça", "Comment vous appelez-vous ?", "Je m'appelle", "Enchanté", "Ravi de vous rencontrer", "Où êtes-vous ?", "Je suis ici", "D'où venez-vous ?", "Je viens de France", "Quel âge avez-vous ?", "J'ai...", "Où est le carrousel ?", "Où sont mes bagages ?", "Aidez-moi s'il vous plaît", "J'ai perdu ma valise", "Est-ce que c'est loin ?", "C'est près d'ici", "Tournez à droite", "Allez tout droit", "C'est à gauche", "Je ne comprends pas", "Pouvez-vous répéter ?", "Parlez plus lentement", "Parlez-vous anglais ?", "Je parle un peu français", "A quelle heure ?", "Il est midi", "Maintenant", "Aujourd'hui", "Demain", "Hier", "Combien ça coûte ?", "C'est cher", "C'est bon marché", "Je voudrais acheter...", "Avez-vous de la monnaie ?", "Attention !", "C'est dangereux", "C'est sûr", "J'ai faim", "J'ai soif", "Je suis fatigué", "Je suis malade", "Où sont les toilettes ?", "L'addition, s'il vous plaît", "J'aimerais", "C'est délicieux", "Ce n'est pas bon", "Un moment s'il vous plaît", "Ne quittez pas", "Allons-y", "Attendez-moi", "Qu'est-ce que c'est ?", "C'est ça", "Exactement", "Peut-être", "Probablement", "Jamais", "Toujours", "Souvent", "Parfois", "Je t'aime", "J'aime ça", "Je déteste ça", "Je suis désolé", "Ce n'est pas grave", "Félicitations", "Bonne chance", "Bon appétit", "Bonne santé", "Joyeux anniversaire", "Bon voyage", "Bonnes vacances", "Bon courage", "À bientôt", "À plus tard", "À demain", "Salut", "C'est terminé", "C'est parti", "On y va", "Pourquoi pas ?", "Quoi de neuf ?", "Pas grand-chose", "C'est super", "C'est génial"
+  ]
+}

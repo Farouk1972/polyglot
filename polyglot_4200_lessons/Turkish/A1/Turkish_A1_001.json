@@ -1,0 +1,180 @@
+{
+  "language": "Turkish",
+  "cefr": "A1",
+  "lesson_number": 1,
+  "title": "Welcome to Istanbul",
+  "setting": "Karaköy Harbor, Ferry Dock",
+  "protagonist": "Emre",
+  "conflict": "Emre left his camera on the ferry from Kadıköy, but the ferry has already departed again.",
+  "lesson_id": "TR_A1_001",
+  "grammar_point": "Vowel Harmony and Locative Case (-de/da/te/ta)\n\nRules:\n- The locative suffix means 'in, on, at'.\n- If the last vowel of the word is back (a, ı, o, u), use -da or -ta.\n- If the last vowel is front (e, i, ö, ü), use -de or -te.\n- After hard consonants (ç, f, h, k, p, s, ş, t), the 'd' becomes 't'.\n\nPitfalls:\n- Forgetting the consonant mutation (e.g., 'sokakta' instead of 'sokakda').\n\nPro-Tips:\n- Memorize the 'Fıstıkçı Şahap' rule for hard consonants.",
+  "conjugation_table": "Verb: Unutmak (To forget) - Past Tense (Di'li Geçmiş Zaman)\n\nBen unuttum    | Biz unuttuk\nSen unuttun    | Siz unuttunuz\nO unuttu       | Onlar unuttular",
+  "narrative_phases": {
+    "encounter": "Emre, Kadıköy'den bindiği vapurdan Karaköy'de iner. Boğaz'ın manzarası harikadır. Martılar uçuyor ve simit bekliyor. İskelede yürürken aniden bir şey fark eder. Çantası çok hafiftir. Eliyle kontrol eder. Gözleri faltaşı gibi açılır. Kamerası yoktur.",
+    "complexity": "Hemen arkasını döner. Vapura doğru koşar. Ancak çok geç kalmıştır. Vapur çoktan hareket etmiş ve denizde ilerlemektedir. Emre panikler. İçinde çok önemli fotoğraflar vardır. Çevresine bakınır ve bir iskele görevlisi görür. Görevli çay içmektedir.",
+    "resolution": "Emre görevlinin yanına gider. Durumu heyecanla anlatır. Görevli telsizini çıkarır ve diğer iskeleyi arar. Kısa bir konuşmadan sonra görevli gülümser. Kamera bulunmuştur. Vapur Kadıköy'e dönünce oradaki ofisten alabilecektir. Emre derin bir nefes alır.",
+    "dialogue": "Emre: Affedersiniz, kameramı vapurda unuttum!\nGörevli: Geçmiş olsun kardeşim. Hangi vapurdu?\nEmre: Kadıköy vapuru. Az önce kalktı.\nGörevli: Tamam, dur bekle. Telsizle bir sorayım... Alo, Kadıköy iskele orada bir kamera bulunmuş mu?\nEmre: Lütfen bulunsun...\nGörevli: Şanslısın genç. Bulunmuş. Gidip oradan alabilirsin.\nEmre: Çok teşekkür ederim!"
+  },
+  "arabic_sync": {
+    "encounter": "ينزل إيمري في كاراكوي من العبارة التي استقلها من كاديكوي. إطلالة البوسفور رائعة. طيور النورس تطير وتنتظر السميت. بينما يمشي على الرصيف، يلاحظ شيئًا فجأة. حقيبته خفيفة للغاية. يتحقق بيده. تتسع عيناه لتصبحا مثل أحجار الفال (مندهشتان بشدة). كاميرته غير موجودة.",
+    "complexity": "يستدير على الفور. يركض نحو العبارة. ومع ذلك، فقد فات الأوان. لقد تحركت العبارة بالفعل وهي تتقدم في البحر. يصاب إيمري بالذعر. توجد صور مهمة جدًا بداخلها (الكاميرا). ينظر حوله ويرى موظفًا في الرصيف. الموظف يشرب الشاي.",
+    "resolution": "يذهب إيمري إلى الموظف. يشرح الموقف بحماس. يخرج الموظف جهاز الراديو الخاص به ويتصل بالرصيف الآخر. بعد محادثة قصيرة، يبتسم الموظف. تم العثور على الكاميرا. عندما تعود العبارة إلى كاديكوي، سيتمكن من استلامها من المكتب هناك. يأخذ إيمري نفسًا عميقًا.",
+    "dialogue": "إيمري: معذرة، لقد نسيت كاميرتي في العبارة!\nالموظف: الحمد لله على السلامة (تُقال للتخفيف) يا أخي. أي عبارة كانت؟\nإيمري: عبارة كاديكوي. غادرت للتو.\nالموظف: حسنا، توقف وانتظر. لأسأل بالراديو... ألو، رصيف كاديكوي، هل تم العثور على كاميرا هناك؟\nإيمري: أرجو أن يجدوها...\nالموظف: أنت محظوظ أيها الشاب. تم العثور عليها. يمكنك الذهاب واستلامها من هناك.\nإيمري: شكرا جزيلا لك!"
+  },
+  "dialogue": "Emre: Affedersiniz, kameramı vapurda unuttum!\nGörevli: Geçmiş olsun kardeşim. Hangi vapurdu?\nEmre: Kadıköy vapuru. Az önce kalktı.\nGörevli: Tamam, dur bekle. Telsizle bir sorayım... Alo, Kadıköy iskele orada bir kamera bulunmuş mu?\nEmre: Lütfen bulunsun...\nGörevli: Şanslısın genç. Bulunmuş. Gidip oradan alabilirsin.\nEmre: Çok teşekkür ederim!",
+  "vocabulary": [
+    {
+      "word": "vapur",
+      "ipa": "/vɑˈpuɾ/",
+      "article": "N/A",
+      "plural": "vapurlar",
+      "arabic": "عبّارة",
+      "meaning": "Ferry",
+      "examples": [
+        "Vapur seferleri iptal edildi. (Formal)",
+        "Vapura biniyorum. (Daily)",
+        "Yeni vapurlar hatta eklendi. (Professional)",
+        "Arapça kökenli bir kelime. (Linguistic)",
+        "Vapuru kaçırdım aga. (Slang)"
+      ]
+    },
+    {
+      "word": "unutmak",
+      "ipa": "/u.nutˈmɑk/",
+      "article": "N/A",
+      "plural": "N/A",
+      "arabic": "ينسى",
+      "meaning": "To forget",
+      "examples": [
+        "Lütfen eşyalarınızı unutmayınız. (Formal)",
+        "Anahtarlarımı unuttum. (Daily)",
+        "Raporu göndermeyi unutmayın. (Professional)",
+        "Master eklentisi -mak'tır. (Linguistic)",
+        "Onu çoktan unuttum. (Slang)"
+      ]
+    },
+    {
+      "word": "çanta",
+      "ipa": "/tʃɑnˈtɑ/",
+      "article": "N/A",
+      "plural": "çantalar",
+      "arabic": "حقيبة",
+      "meaning": "Bag",
+      "examples": [
+        "Şüpheli çanta yetkililere bildirildi. (Formal)",
+        "Çantamı tutar mısın? (Daily)",
+        "Toplantı çantası hazırlandı. (Professional)",
+        "Yalın halde bir isim. (Linguistic)",
+        "Çantada keklik! (Slang idiom)"
+      ]
+    },
+    {
+      "word": "hemen",
+      "ipa": "/heˈmɛn/",
+      "article": "N/A",
+      "plural": "N/A",
+      "arabic": "فورا",
+      "meaning": "Immediately",
+      "examples": [
+        "Olay yerine hemen intikal edildi. (Formal)",
+        "Hemen geliyorum. (Daily)",
+        "Dosyayı hemen inceleyin. (Professional)",
+        "Zarf görevindedir. (Linguistic)",
+        "Hemen damla! (Slang)"
+      ]
+    },
+    {
+      "word": "görevli",
+      "ipa": "/ɟœ.ɾɛvˈli/",
+      "article": "N/A",
+      "plural": "görevliler",
+      "arabic": "موظف / مسؤول",
+      "meaning": "Official / Attendant",
+      "examples": [
+        "Güvenlik görevlisi müdahale etti. (Formal)",
+        "Şu görevliye soralım. (Daily)",
+        "Görevliler toplantıda. (Professional)",
+        "Görev isminden türemiştir. (Linguistic)",
+        "Görevli tip tip baktı. (Slang)"
+      ]
+    },
+    {
+      "word": "telsiz",
+      "ipa": "/tɛlˈsiz/",
+      "article": "N/A",
+      "plural": "telsizler",
+      "arabic": "جهاز لاسلكي",
+      "meaning": "Radio / Walkie-talkie",
+      "examples": [
+        "Telsiz iletişimi koptu. (Formal)",
+        "Polis telsizi duyuluyor. (Daily)",
+        "Telsiz donanımları güncellenecek. (Professional)",
+        "Tel ve isminden -siz ekiyle türemiş. (Linguistic)",
+        "Telsizden vızıltı geliyor. (Slang)"
+      ]
+    },
+    {
+      "word": "deniz",
+      "ipa": "/dɛˈniz/",
+      "article": "N/A",
+      "plural": "denizler",
+      "arabic": "بحر",
+      "meaning": "Sea",
+      "examples": [
+        "Deniz seviyesinde basınç ölçüldü. (Formal)",
+        "Deniz çok güzel bugün. (Daily)",
+        "Deniz taşımacılığı raporu. (Professional)",
+        "Yalın haldedir. (Linguistic)",
+        "Deniz fena dalgalı hacı. (Slang)"
+      ]
+    },
+    {
+      "word": "koşmak",
+      "ipa": "/kɔʃˈmɑk/",
+      "article": "N/A",
+      "plural": "N/A",
+      "arabic": "يركض",
+      "meaning": "To run",
+      "examples": [
+        "Sporcu maratonda koştu. (Formal)",
+        "Her sabah koşarım. (Daily)",
+        "Hedeflere ulaşmak için koşmalıyız. (Professional)",
+        "Geçişsiz bir fiildir. (Linguistic)",
+        "Koş ulan koş! (Slang)"
+      ]
+    },
+    {
+      "word": "bulmak",
+      "ipa": "/bulˈmɑk/",
+      "article": "N/A",
+      "plural": "N/A",
+      "arabic": "يجد",
+      "meaning": "To find",
+      "examples": [
+        "Eksik evraklar bulundu. (Formal)",
+        "Anahtarımı buldum. (Daily)",
+        "Yeni bir çözüm bulduk. (Professional)",
+        "Geçişli bir fiildir. (Linguistic)",
+        "Yolunu buluruz. (Slang)"
+      ]
+    },
+    {
+      "word": "teşekkür",
+      "ipa": "/tɛ.ʃɛcˈcyɾ/",
+      "article": "N/A",
+      "plural": "teşekkürler",
+      "arabic": "شكر",
+      "meaning": "Thanks",
+      "examples": [
+        "Destekleriniz için teşekkür ederiz. (Formal)",
+        "Çok teşekkürler. (Daily)",
+        "Teşekkür mektubu gönderildi. (Professional)",
+        "Arapça kökenli. 'Ederim' ile kullanılır. (Linguistic)",
+        "Eyvallah teşekkür. (Slang)"
+      ]
+    }
+  ],
+  "expressions_100": [
+    "Merhaba", "Günaydın", "İyi akşamlar", "İyi geceler", "Görüşürüz", "Hoşça kal", "Lütfen", "Teşekkür ederim", "Bir şey değil", "Rica ederim", "Afedersiniz", "Özür dilerim", "Evet", "Hayır", "Bilmiyorum", "Tabii ki", "Tamam", "Nasılsınız?", "İyiyim", "Fena değil", "Şöyle böyle", "Adınız ne?", "Benim adım...", "Memnun oldum", "Sizi gördüğüme sevindim", "Neredesiniz?", "Buradayım", "Nerelisiniz?", "Ben İstanbulluyum", "Kaç yaşındasınız?", "Ben ... yaşındayım", "Vapur nerede?", "Bagajım nerede?", "Bana yardım edin lütfen", "Çantamı kaybettim", "Kameramı unuttum", "Buraya yakın mı?", "Çok uzak", "Sağa dönün", "Düz gidin", "Solda kalıyor", "Anlamıyorum", "Tekrar edebilir misiniz?", "Daha yavaş konuşun", "İngilizce konuşuyor musunuz?", "Biraz Türkçe konuşuyorum", "Saat kaç?", "Saat on iki", "Şimdi", "Bugün", "Yarın", "Dün", "Ne kadar?", "Çok pahalı", "Oldukça ucuz", "Satın almak istiyorum", "Bozuk paranız var mı?", "Dikkat!", "Çok tehlikeli", "Güvenli", "Açım", "Susadım", "Yoruldum", "Hastayım", "Tuvalet nerede?", "Hesap lütfen", "Şundan istiyorum", "Çok lezzetli", "Güzel değil", "Bir dakika lütfen", "Hemen geliyorum", "Gidelim", "Beni bekleyin", "Bu nedir?", "İşte bu", "Kesinlikle", "Belki", "Muhtemelen", "Asla", "Her zaman", "Sık sık", "Bazen", "Seni seviyorum", "Bunu sevdim", "Bundan nefret ettim", "Üzgünüm", "Sorun değil", "Tebrikler", "İyi şanslar", "Afiyet olsun", "Çok yaşa", "Doğum günün kutlu olsun", "İyi yolculuklar", "İyi tatiller", "Kolay gelsin", "Görüşmek üzere", "Sonra görüşürüz", "Yarın görüşürüz", "Selam", "Bitti", "Başlıyoruz", "Haydi", "Neden olmasın?", "Naber?", "İyilik sağlık", "Harika", "Süper"
+  ]
+}
